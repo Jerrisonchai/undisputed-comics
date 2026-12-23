@@ -12,3 +12,6 @@ Vanilla JavaScript · HTML/CSS · Supabase (auth, database, storage)
 
 ## Run Locally
 Serve statically (Supabase backend via the `supabase/` migrations).
+
+## Live
+https://jerrisonchai.github.io/undisputed-comics/
